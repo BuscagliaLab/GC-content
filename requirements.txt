@@ -7,3 +7,4 @@ scipy==1.15.3
 statsmodels==0.14.4
 numpy==2.2.6
 pyarrow==19.0.1
+# Force dependency refresh
