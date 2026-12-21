@@ -10,7 +10,11 @@ import tempfile
 import zipfile
 import os
 
-st.write("NumPy version:", np.__version__)
+st.write("NumPy:", numpy.__version__)
+st.write("SciPy:", scipy.__version__)
+st.write("Pandas:", pandas.__version__)
+st.write("PyArrow:", pyarrow.__version__)
+st.write("Statsmodels:", statsmodels.__version__)
 
 #functions
 def f_smoothcal(dataframe, column, f_smooth_points=100):
