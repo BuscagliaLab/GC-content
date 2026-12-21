@@ -4,15 +4,19 @@ import numpy as np
 import seaborn as sns
 import matplotlib.pyplot as plt
 import statsmodels.api as sm
+import scipy
+import pyarrow
+import statsmodels
 from Bio import SeqIO
 from io import StringIO
 import tempfile
 import zipfile
 import os
 
-st.write("NumPy:", numpy.__version__)
+# Check package versions
+st.write("NumPy:", np.__version__)
 st.write("SciPy:", scipy.__version__)
-st.write("Pandas:", pandas.__version__)
+st.write("Pandas:", pd.__version__)
 st.write("PyArrow:", pyarrow.__version__)
 st.write("Statsmodels:", statsmodels.__version__)
 
