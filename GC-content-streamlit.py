@@ -10,6 +10,8 @@ import tempfile
 import zipfile
 import os
 
+st.write("NumPy version:", np.__version__)
+
 #functions
 def f_smoothcal(dataframe, column, f_smooth_points=100):
     points = len(dataframe[column])
